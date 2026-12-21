@@ -4959,7 +4959,7 @@
           },
           "displayVersion": {
             "type": "integer",
-            "description": "The form display version (only for membership and event).",
+            "description": "The form display version (only for membership, event and shop).",
             "format": "int32",
             "nullable": true
           },
@@ -6916,11 +6916,6 @@
             "description": "The amount for this refund, excluding tip and insurance.",
             "format": "int32"
           },
-          "amountTip": {
-            "type": "integer",
-            "description": "The amount tip for this refund.",
-            "format": "int32"
-          },
           "amountInsurance": {
             "type": "integer",
             "description": "Cancellation insurance amount refunded in cents (0 if none).",
@@ -6934,7 +6929,7 @@
           }
         },
         "additionalProperties": false,
-        "description": "The refund operation with the Id, amount, amount tip, amount insurance and the status."
+        "description": "The refund operation with the Id, amount, amount insurance and the status. The tip is not exposed to external users."
       },
       "HelloAsso.Api.V5.Common.Models.Statistics.ShareItem": {
         "type": "object",
